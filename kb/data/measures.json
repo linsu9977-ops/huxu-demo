@@ -1,0 +1,316 @@
+[
+  {
+    "measure_id": "M-BRADEN",
+    "tool": "Braden",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "压力性损伤",
+    "measures": [
+      "按频次翻身",
+      "减压垫/减压床垫",
+      "皮肤清洁干燥",
+      "营养支持",
+      "每班皮肤观察"
+    ],
+    "source": "压力性损伤预防护理常规（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-MORSE",
+    "tool": "Morse",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "跌倒",
+    "measures": [
+      "床档",
+      "呼叫器",
+      "防滑",
+      "陪护",
+      "防跌倒宣教"
+    ],
+    "source": "跌倒风险评估与预防护理常规（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-BARTHEL",
+    "tool": "Barthel",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "ADL 依赖",
+    "measures": [
+      "生活护理",
+      "协助活动",
+      "防跌倒",
+      "康复指导"
+    ],
+    "source": "日常生活活动能力评估（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-GCS",
+    "tool": "GCS",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "意识障碍",
+    "measures": [
+      "意识/瞳孔观察",
+      "气道保护",
+      "安全防护",
+      "按需报告医师"
+    ],
+    "source": "意识状态评估与护理（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-NRS2002",
+    "tool": "NRS2002",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "营养不良",
+    "measures": [
+      "营养评估",
+      "饮食指导",
+      "营养科会诊（按医嘱）"
+    ],
+    "source": "营养风险筛查护理要求（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-NYHA",
+    "tool": "NYHA",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "心功能不全",
+    "measures": [
+      "活动与休息",
+      "容量管理",
+      "症状观察",
+      "健康教育"
+    ],
+    "source": "心力衰竭护理要点（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-PAIN-NRS",
+    "tool": "疼痛 NRS",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "疼痛",
+    "measures": [
+      "疼痛评估",
+      "非药物措施",
+      "按医嘱镇痛",
+      "复评"
+    ],
+    "source": "疼痛评估与护理常规（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-CAPRINI",
+    "tool": "Caprini",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "VTE",
+    "measures": [
+      "VTE 风险评估",
+      "早期活动",
+      "机械/药物预防（按医嘱）"
+    ],
+    "source": "VTE 预防护理常规（学习摘要）",
+    "status": "draft",
+    "citation_refs": [],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-09",
+    "tool": "静脉输液观察（观察）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "输液/通路相关",
+    "measures": [
+      "观察泵速/滴速与剩余量",
+      "观察穿刺点有无红肿、渗血、渗液",
+      "观察通路是否通畅",
+      "观察输液反应"
+    ],
+    "source": "《基础护理学》第7版 p.366–370",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-10",
+    "tool": "输液泵速执行（执行）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "泵入速度/血压波动",
+    "measures": [
+      "按医嘱调节泵速并记录 ml/h",
+      "血管扩张药泵入前后测血压",
+      "速度调整以医嘱为准",
+      "记录开始/结束时间"
+    ],
+    "source": "《基础护理学》第7版 p.366–370",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-11",
+    "tool": "留置针穿刺点评估（观察）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "静脉炎/感染/渗漏",
+    "measures": [
+      "每日评估穿刺点红肿、渗血、渗液、疼痛、条索",
+      "观察敷料是否清洁固定",
+      "观察导管是否在位、通畅",
+      "异常按医嘱处理并记录"
+    ],
+    "source": "《基础护理学》第7版 p.366–370",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-12",
+    "tool": "拔针与按压（执行）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "穿刺点渗血/血肿",
+    "measures": [
+      "拔针后按压 3–5 min",
+      "观察局部有无渗血、血肿",
+      "记录拔针时间与局部情况",
+      "凝血异常者按医嘱延长按压"
+    ],
+    "source": "《基础护理学》第7版 p.370",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-13",
+    "tool": "压力性损伤风险评估与皮肤观察（观察）",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "压力性损伤",
+    "measures": [
+      "按 Braden 评分与机构频次复评",
+      "观察受压部位皮肤颜色与完整性",
+      "记录压红、破损及变化",
+      "高风险时报告并落实减压措施"
+    ],
+    "source": "《基础护理学》第7版 压力性损伤章【页码待核对】",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-14",
+    "tool": "压力性损伤预防（执行）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "压力性损伤",
+    "measures": [
+      "按频次体位变换",
+      "使用减压装置",
+      "保持皮肤清洁干燥",
+      "营养支持（按医嘱）"
+    ],
+    "source": "《基础护理学》第7版 压力性损伤章【页码待核对】",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-54",
+    "tool": "出血观察（观察）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "出血",
+    "measures": [
+      "观察牙龈、皮肤、黑便与穿刺点出血",
+      "记录出血部位、量与变化",
+      "异常及时报告医师"
+    ],
+    "source": "《基础护理学》第7版 p.366–370；《内科护理学》第7版 p.185",
+    "status": "draft",
+    "citation_refs": ["CITE-020", "CITE-018"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-55",
+    "tool": "抗栓治疗执行（执行）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "出血",
+    "measures": [
+      "双抗/抗凝按医嘱执行",
+      "出血时暂停并报告医师",
+      "记录执行时间与剂量核对结果"
+    ],
+    "source": "《内科护理学》第7版 p.185–195",
+    "status": "draft",
+    "citation_refs": ["CITE-018"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-56",
+    "tool": "感染观察（观察）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "感染",
+    "measures": [
+      "监测体温与白细胞",
+      "观察穿刺点红肿、渗液",
+      "落实无菌操作"
+    ],
+    "source": "《基础护理学》第7版 p.366–370",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-57",
+    "tool": "感染预防（执行）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "感染",
+    "measures": [
+      "按规范更换敷料",
+      "落实手卫生",
+      "导管护理与固定"
+    ],
+    "source": "《基础护理学》第7版 p.366–370",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-58",
+    "tool": "跌倒风险观察（观察）",
+    "score": "评分阈值以 qc.js 判定为准（本卡不重复阈值）",
+    "risk": "跌倒",
+    "measures": [
+      "询问跌倒史",
+      "观察步态与头晕",
+      "核对利尿剂使用"
+    ],
+    "source": "《基础护理学》第7版 评估章节【页码待核对】",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  },
+  {
+    "measure_id": "M-59",
+    "tool": "跌倒预防（执行）",
+    "score": "不适用（护理措施，非量表）",
+    "risk": "跌倒",
+    "measures": [
+      "床挡与防滑垫",
+      "协助如厕",
+      "夜间巡视"
+    ],
+    "source": "《基础护理学》第7版 评估章节【页码待核对】",
+    "status": "draft",
+    "citation_refs": ["CITE-020"],
+    "version": "1.0.0"
+  }
+]

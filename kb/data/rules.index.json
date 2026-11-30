@@ -1,0 +1,434 @@
+{
+  "version": "1.0.0",
+  "generated_from": "assets/js/qc.js (2026-11-26: +N25/N26/N27/N28)",
+  "count": 71,
+  "note": "由 qc.js 生成，只读。rule_id 是唯一事实源，禁止在此新增、重排或改号。",
+  "rules": [
+    {
+      "rule_id": "A01",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "入院评估必填项缺失"
+    },
+    {
+      "rule_id": "A02",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "入院评估超时"
+    },
+    {
+      "rule_id": "A03",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "入院评估签名缺失"
+    },
+    {
+      "rule_id": "A04",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "生命体征数值异常"
+    },
+    {
+      "rule_id": "A05",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "过敏史与记录内容冲突"
+    },
+    {
+      "rule_id": "A06",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "跌倒高风险未记录预防措施"
+    },
+    {
+      "rule_id": "A07",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "压力性损伤高风险未记录预防措施"
+    },
+    {
+      "rule_id": "A08",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "营养风险未记录干预"
+    },
+    {
+      "rule_id": "A09",
+      "group": "A",
+      "group_name": "入院评估",
+      "title": "疼痛评分较高未记录疼痛护理"
+    },
+    {
+      "rule_id": "N01",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "首次护理记录超时"
+    },
+    {
+      "rule_id": "N02",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "护理记录 PIO 必填项缺失"
+    },
+    {
+      "rule_id": "N03",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "护理记录签名缺失"
+    },
+    {
+      "rule_id": "N04",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "疼痛描述与评分矛盾"
+    },
+    {
+      "rule_id": "N05",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "体温描述与数值矛盾"
+    },
+    {
+      "rule_id": "N06",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "血压描述与数值矛盾"
+    },
+    {
+      "rule_id": "N07",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "血氧描述与数值矛盾"
+    },
+    {
+      "rule_id": "N08",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "水肿描述与体重变化矛盾"
+    },
+    {
+      "rule_id": "N09",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "尿量描述与出入量矛盾"
+    },
+    {
+      "rule_id": "N10",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "出入量合计与分项不一致"
+    },
+    {
+      "rule_id": "N11",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "心力衰竭护理要点缺失"
+    },
+    {
+      "rule_id": "N12",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "PCI 术后护理要点缺失"
+    },
+    {
+      "rule_id": "N13",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "出现诊断性结论"
+    },
+    {
+      "rule_id": "N14",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "药物剂量缺少医嘱依据或出现处方建议"
+    },
+    {
+      "rule_id": "N15",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "模糊表述"
+    },
+    {
+      "rule_id": "N16",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "记录时间格式不规范"
+    },
+    {
+      "rule_id": "N17",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "记录中的药物未在医嘱中找到"
+    },
+    {
+      "rule_id": "N18",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "护理记录未引用生命体征"
+    },
+    {
+      "rule_id": "N19",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "低氧未记录氧疗或处理"
+    },
+    {
+      "rule_id": "N20",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "出血观察前后矛盾"
+    },
+    {
+      "rule_id": "N21",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "护理级别-生命体征记录频次不合规"
+    },
+    {
+      "rule_id": "N22",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "体温单/生命体征必填项缺失"
+    },
+    {
+      "rule_id": "N23",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "输液泵速度未记录"
+    },
+    {
+      "rule_id": "N24",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "静脉输液通路/穿刺点未记录观察"
+    },
+    {
+      "rule_id": "E01",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "健康教育记录必填项缺失"
+    },
+    {
+      "rule_id": "E02",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "健康教育记录签名缺失"
+    },
+    {
+      "rule_id": "E03",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "健康教育时间格式不规范"
+    },
+    {
+      "rule_id": "E04",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "健康教育要点缺失"
+    },
+    {
+      "rule_id": "E05",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "患者理解程度未记录"
+    },
+    {
+      "rule_id": "E06",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "健康教育出现越界内容"
+    },
+    {
+      "rule_id": "E07",
+      "group": "E",
+      "group_name": "健康教育",
+      "title": "健康教育模糊表述"
+    },
+    {
+      "rule_id": "H01",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "心衰未记录端坐呼吸/夜间阵发性呼吸困难"
+    },
+    {
+      "rule_id": "H02",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "NYHA III/IV 未记录活动与休息指导"
+    },
+    {
+      "rule_id": "H03",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "利尿剂未标注医嘱依据"
+    },
+    {
+      "rule_id": "H04",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "体重短期增加未提示液体潴留"
+    },
+    {
+      "rule_id": "H05",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "体重测量条件未记录"
+    },
+    {
+      "rule_id": "P01",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "穿刺点未记录远端肢体循环"
+    },
+    {
+      "rule_id": "P02",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "双抗治疗未记录出血观察"
+    },
+    {
+      "rule_id": "P03",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "穿刺点异常未记录报告/处理"
+    },
+    {
+      "rule_id": "P04",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "饮水/水化未记录尿量/尿色"
+    },
+    {
+      "rule_id": "P05",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "术侧制动未记录时间/解除"
+    },
+    {
+      "rule_id": "D01",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导必填项缺失"
+    },
+    {
+      "rule_id": "D02",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导签名缺失"
+    },
+    {
+      "rule_id": "D03",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导时间格式不规范"
+    },
+    {
+      "rule_id": "D04",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导要点缺失"
+    },
+    {
+      "rule_id": "D05",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导理解程度未记录"
+    },
+    {
+      "rule_id": "D06",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导出现越界内容"
+    },
+    {
+      "rule_id": "D07",
+      "group": "D",
+      "group_name": "出院指导",
+      "title": "出院指导模糊表述"
+    },
+    {
+      "rule_id": "H06",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "呼吸困难/SpO2 闭环不完整"
+    },
+    {
+      "rule_id": "H07",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "水肿/体重/出入量闭环不完整"
+    },
+    {
+      "rule_id": "H08",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "活动耐力评估与指导缺失"
+    },
+    {
+      "rule_id": "H09",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "心率心律异常观察不完整"
+    },
+    {
+      "rule_id": "H10",
+      "group": "H",
+      "group_name": "心衰专项",
+      "title": "皮肤受压风险措施与评价缺失"
+    },
+    {
+      "rule_id": "P06",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "胸痛胸闷闭环不完整"
+    },
+    {
+      "rule_id": "P07",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "心率心律/血压异常观察不完整"
+    },
+    {
+      "rule_id": "P08",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "PCI 穿刺点闭环不完整"
+    },
+    {
+      "rule_id": "P09",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "活动与排便指导缺失"
+    },
+    {
+      "rule_id": "P10",
+      "group": "P",
+      "group_name": "PCI 专项",
+      "title": "饮食与生活方式指导缺失"
+    },
+    {
+      "rule_id": "N25",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "医嘱复查未执行记录"
+    },
+    {
+      "rule_id": "N26",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "护理级别变更未记录"
+    },
+    {
+      "rule_id": "N27",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "吸氧记录不完整（流量/给氧后 SpO₂）"
+    },
+    {
+      "rule_id": "N28",
+      "group": "N",
+      "group_name": "护理记录",
+      "title": "血管活性药泵入前后血压未记录"
+    }
+  ]
+}

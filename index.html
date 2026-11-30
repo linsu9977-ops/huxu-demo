@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="护序：面向心内科病房的护理程序智能工作台，覆盖评估、诊断、计划、实施、评价全流程；规则质控与依据可追溯。模拟演示，不接收真实患者数据。">
+  <meta name="theme-color" content="#0c2336">
+  <title>护序 · 心内科护理程序智能工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b26'/%3E%3Cpath d='M32 50s-16-8-16-20V16l16-6 16 6v14c0 12-16 20-16 20z' fill='none' stroke='%234fc1c5' stroke-width='3'/%3E%3Cpath d='M22 32h7l3-8 5 16 3-8h5' fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="static-banner" id="static-banner" role="status" aria-live="polite" hidden>
+    <span class="static-banner-dot" aria-hidden="true"></span>
+    <span class="static-banner-text">静态演示版 · 模拟数据 · AI 功能需本地运行</span>
+    <span class="static-banner-sub">规则 / 知识库 / 诊断 / 计划 / 质控 / 补正 / 计划执行均可用</span>
+    <button type="button" class="static-banner-close" data-action="dismiss-static-banner" aria-label="关闭静态演示提示">×</button>
+  </div>
+
+  <a class="skip-link" href="#view">跳到主要内容</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="36" height="36" fill="none">
+            <path d="M32 56S8 44 8 26V12l24-8 24 8v14C56 44 32 56 32 56z" stroke="currentColor" stroke-width="2.4" opacity=".9"/>
+            <path d="M18 32h8l4-10 6 20 4-10h6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">护序</div>
+          <div class="brand-sub">心内科护理程序工作台</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <div class="nav-group">
+          <div class="nav-title">护理程序</div>
+          <a class="nav-item" href="#/dashboard" data-nav="dashboard">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            <span>总览 · 患者与评估</span>
+          </a>
+          <a class="nav-item" href="#/diagnosis" data-nav="diagnosis">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 3h3v13H5V7h3z"/><path d="M9 12h6M9 16h4"/><path d="M9 7h6"/></svg>
+            <span>护理诊断</span>
+          </a>
+          <a class="nav-item" href="#/plan" data-nav="plan">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 10h6M9 14h6M9 18h4"/></svg>
+            <span>护理计划</span>
+          </a>
+          <a class="nav-item" href="#/workspace" data-nav="workspace">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+            <span>实施记录</span>
+          </a>
+          <a class="nav-item" href="#/quality" data-nav="quality">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+            <span>评价分析</span>
+          </a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-title">质控与工具</div>
+          <a class="nav-item" href="#/intake" data-nav="intake">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            <span>自主质控</span>
+          </a>
+          <a class="nav-item" href="#/knowledge" data-nav="knowledge">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>知识库</span>
+          </a>
+          <a class="nav-item" href="#/settings" data-nav="settings">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1 14h6M9 8h6M17 16h6"/></svg>
+            <span>设置</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="sidebar-note">
+        <span class="sidebar-pill"><span class="pill-dot"></span>模拟数据</span>
+        <p>不接收真实患者数据。所有输出仅为参考建议，需护士核对。</p>
+      </div>
+      <div class="sidebar-foot">
+        <span>v0.4.0 · 本地演示</span>
+        <span>无需安装</span>
+      </div>
+    </aside>
+
+    <div class="nav-scrim" id="nav-scrim" aria-hidden="true"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="btn btn-icon menu-btn" id="menu-toggle" aria-label="打开导航">
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <div class="topbar-title">
+            <div class="topbar-kicker">心内科 · 护理程序</div>
+            <h1 id="page-title">总览 · 患者与评估</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button type="button" class="badge badge-neutral ai-badge" id="ai-badge" data-action="ai-settings" title="AI 设置">
+            <span class="pill-dot"></span><span id="ai-badge-text">本地演示</span>
+          </button>
+          <span class="badge badge-sim"><span class="pill-dot"></span>模拟数据 · 非临床使用</span>
+          <button type="button" class="btn btn-icon" id="theme-toggle" data-action="toggle-theme" aria-label="切换主题"></button>
+        </div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+
+      <footer class="app-footer">
+        <span>护序 · 心内科护理程序智能工作台</span>
+        <span>模拟数据 · 不接收真实患者数据 · 不构成诊断或处方建议</span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <noscript>
+    <div class="noscript">请启用 JavaScript 以使用本演示。本页面为纯前端应用，不需要后端服务。</div>
+  </noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/records.js"></script>
+<script src="assets/js/demo-case-wu.js"></script>
+  <script src="assets/js/qc.js"></script>
+  <script src="assets/js/kb-data.js"></script>
+  <script src="assets/js/scales.js"></script>
+  <script src="assets/js/tempchart.js"></script>
+  <script src="assets/js/io.js"></script>
+  <script src="assets/js/analyze.js"></script>
+  <script src="assets/js/rule-tiers.js"></script>
+<script src="assets/js/rule-mapping.js"></script>
+<script src="assets/js/eval.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <script src="assets/js/finding-pipeline.js"></script>
+<script src="assets/js/clinical-rules.js"></script>
+  <script src="assets/js/diagnoses-data.js"></script>
+  <script src="assets/js/diagnosis-engine.js"></script>
+  <script src="assets/js/state-machine.js"></script>
+  <script src="assets/js/measures-data.js"></script>
+  <script src="assets/js/record-draft.js"></script>
+  <script src="assets/js/iv-calc.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

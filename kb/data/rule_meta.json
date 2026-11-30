@@ -1,0 +1,905 @@
+[
+  {
+    "rule_id": "A01",
+    "explanation": "入院评估是后续护理判断的起点；意识、过敏史、风险与生命体征缺项会造成信息断层。",
+    "suggestion_template": "请核对原始记录，补充或修正“入院评估必填项缺失”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A02",
+    "explanation": "入院评估超时会影响及时性；8 小时为演示默认值，实际以本院制度为准。",
+    "suggestion_template": "请按本院护理文书时限要求核对并补记，注明实际完成时间与超时原因。",
+    "citation_refs": [
+      "CITE-003",
+      "CITE-006"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A03",
+    "explanation": "签名是文书责任与可追溯性的基本要求；缺签名无法确认完成人。",
+    "suggestion_template": "请由完成记录的护士签全名，并核对记录时间与内容。",
+    "citation_refs": [
+      "CITE-002",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A04",
+    "explanation": "生命体征异常需被准确记录并触发观察；数值异常若未体现会增加漏判风险。",
+    "suggestion_template": "请核对原始记录，补充或修正“生命体征数值异常”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-009"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A05",
+    "explanation": "过敏史与记录冲突会直接影响用药与护理安全；必须核对一致性。",
+    "suggestion_template": "请核对原始记录，补充或修正“过敏史与记录内容冲突”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A06",
+    "explanation": "跌倒高风险未记录预防措施，说明风险评估与护理措施脱节。",
+    "suggestion_template": "请补充风险评估结果对应的护理措施、观察频次与复查记录。",
+    "citation_refs": [
+      "CITE-004",
+      "CITE-009"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A07",
+    "explanation": "压力性损伤高风险未记录措施，会漏掉翻身、减压等关键护理。",
+    "suggestion_template": "请补充风险评估结果对应的护理措施、观察频次与复查记录。",
+    "citation_refs": [
+      "CITE-004",
+      "CITE-009"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A08",
+    "explanation": "营养风险未记录干预，会漏掉营养支持与随访；需体现评估后的措施。",
+    "suggestion_template": "请补充风险评估结果对应的护理措施、观察频次与复查记录。",
+    "citation_refs": [
+      "CITE-004",
+      "CITE-009"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "A09",
+    "explanation": "疼痛评分较高却无疼痛护理记录，说明评估结果未转化为措施。",
+    "suggestion_template": "请补充风险评估结果对应的护理措施、观察频次与复查记录。",
+    "citation_refs": [
+      "CITE-004",
+      "CITE-009"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N01",
+    "explanation": "首次护理记录超时违反及时性；8 小时为演示默认值，实际以本院制度为准。",
+    "suggestion_template": "请按本院护理文书时限要求核对并补记，注明实际完成时间与超时原因。",
+    "citation_refs": [
+      "CITE-003",
+      "CITE-006"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N02",
+    "explanation": "PIO 必填项缺失会使护理问题、措施与结果无法形成闭环。",
+    "suggestion_template": "请核对原始记录，补充或修正“护理记录 PIO 必填项缺失”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N03",
+    "explanation": "护理记录签名缺失会削弱责任追溯；完成人必须可识别。",
+    "suggestion_template": "请由完成记录的护士签全名，并核对记录时间与内容。",
+    "citation_refs": [
+      "CITE-002",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N04",
+    "explanation": "疼痛描述与评分矛盾会误导后续镇痛与观察；应保持一致。",
+    "suggestion_template": "请核对原始记录，补充或修正“疼痛描述与评分矛盾”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N05",
+    "explanation": "体温描述与数值矛盾会降低记录可信度；应核对测量值与表述。",
+    "suggestion_template": "请核对原始记录，补充或修正“体温描述与数值矛盾”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N06",
+    "explanation": "血压描述与数值矛盾会影响循环评估；应核对测量值与表述。",
+    "suggestion_template": "请核对原始记录，补充或修正“血压描述与数值矛盾”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N07",
+    "explanation": "血氧描述与数值矛盾会影响氧合判断；应核对测量值与表述。",
+    "suggestion_template": "请核对原始记录，补充或修正“血氧描述与数值矛盾”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N08",
+    "explanation": "水肿描述与体重变化矛盾会掩盖液体潴留；需结合体重与出入量。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N09",
+    "explanation": "尿量描述与出入量不一致会影响容量管理；应核对计量口径。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N10",
+    "explanation": "出入量合计与分项不一致会直接造成液体平衡误判。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N11",
+    "explanation": "心衰护理要点缺失会漏掉体重、出入量、限液、氧疗等关键观察。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-011",
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N12",
+    "explanation": "PCI 术后护理要点缺失会漏掉穿刺点、制动、出血与胸痛观察。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-016",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N13",
+    "explanation": "护理记录出现诊断性结论超出护士执业范围；应记录客观观察。",
+    "suggestion_template": "请删除诊断、处方或剂量结论，改为客观观察记录，并由医师确认。",
+    "citation_refs": [
+      "CITE-019"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N14",
+    "explanation": "记录中出现无医嘱依据的剂量或处方建议，属于越界内容。",
+    "suggestion_template": "请删除诊断、处方或剂量结论，改为客观观察记录，并由医师确认。",
+    "citation_refs": [
+      "CITE-019"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N15",
+    "explanation": "模糊表述无法支持后续判断；护理记录应具体、可核查。",
+    "suggestion_template": "请核对原始记录，补充或修正“模糊表述”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N16",
+    "explanation": "时间格式不规范会影响时限判断与事件排序。",
+    "suggestion_template": "请按本院护理文书时限要求核对并补记，注明实际完成时间与超时原因。",
+    "citation_refs": [
+      "CITE-003",
+      "CITE-006"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N17",
+    "explanation": "记录中的药物与医嘱不一致会造成执行与追溯风险。",
+    "suggestion_template": "请核对原始记录，补充或修正“记录中的药物未在医嘱中找到”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N18",
+    "explanation": "护理记录未引用生命体征，会削弱病情变化的证据链。",
+    "suggestion_template": "请核对原始记录，补充或修正“护理记录未引用生命体征”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N19",
+    "explanation": "低氧未记录氧疗或处理，说明异常结果未转化为护理行动。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N20",
+    "explanation": "出血观察前后矛盾会影响 PCI 术后风险判断；应保持一致。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-016",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E01",
+    "explanation": "健康教育记录必填项缺失会使教育对象、主题、内容和方法无法追溯。",
+    "suggestion_template": "请核对原始记录，补充或修正“健康教育记录必填项缺失”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E02",
+    "explanation": "健康教育签名缺失会削弱教育责任与完成确认。",
+    "suggestion_template": "请由完成记录的护士签全名，并核对记录时间与内容。",
+    "citation_refs": [
+      "CITE-002",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E03",
+    "explanation": "健康教育时间格式不规范会影响时限与随访排序。",
+    "suggestion_template": "请按本院护理文书时限要求核对并补记，注明实际完成时间与超时原因。",
+    "citation_refs": [
+      "CITE-003",
+      "CITE-006"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E04",
+    "explanation": "健康教育要点缺失会使患者教育不完整；应按病种覆盖关键内容。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-011",
+      "CITE-013",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E05",
+    "explanation": "未记录患者理解程度，无法判断教育是否真正有效。",
+    "suggestion_template": "请核对原始记录，补充或修正“患者理解程度未记录”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-006"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E06",
+    "explanation": "健康教育出现诊断、处方或剂量建议，属于越界内容。",
+    "suggestion_template": "请删除诊断、处方或剂量结论，改为客观观察记录，并由医师确认。",
+    "citation_refs": [
+      "CITE-019"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "E07",
+    "explanation": "健康教育模糊表述无法确认患者实际掌握内容。",
+    "suggestion_template": "请核对原始记录，补充或修正“健康教育模糊表述”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H01",
+    "explanation": "心衰患者端坐呼吸/夜间阵发性呼吸困难是重要病情信号，未记录会漏掉恶化线索。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H02",
+    "explanation": "NYHA III/IV 患者需要活动与休息指导；未记录会漏掉活动风险管理。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H03",
+    "explanation": "利尿剂使用未标注医嘱依据，会使护理记录与医嘱脱节。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H04",
+    "explanation": "体重短期增加常提示液体潴留；未提示会漏掉容量负荷变化。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H05",
+    "explanation": "体重测量条件未记录，会影响体重变化的可比性与判断。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P01",
+    "explanation": "PCI 术后穿刺点需观察远端循环；未记录会漏掉肢体缺血风险。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P02",
+    "explanation": "双抗治疗需观察出血；未记录会漏掉重要不良反应监测。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-016"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P03",
+    "explanation": "穿刺点异常未记录报告/处理，会中断并发症闭环。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P04",
+    "explanation": "饮水/水化未记录尿量与尿色，会影响造影剂相关肾损伤观察。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P05",
+    "explanation": "术侧制动未记录时间与解除，会影响出血与活动安全管理。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D01",
+    "explanation": "出院指导必填项缺失会使用药、饮食、活动、复诊与警示症状无法追溯。",
+    "suggestion_template": "请核对原始记录，补充或修正“出院指导必填项缺失”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D02",
+    "explanation": "出院指导签名缺失会削弱完成确认与责任追溯。",
+    "suggestion_template": "请由完成记录的护士签全名，并核对记录时间与内容。",
+    "citation_refs": [
+      "CITE-002",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D03",
+    "explanation": "出院指导时间格式不规范会影响随访与时限判断。",
+    "suggestion_template": "请按本院护理文书时限要求核对并补记，注明实际完成时间与超时原因。",
+    "citation_refs": [
+      "CITE-003",
+      "CITE-006"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D04",
+    "explanation": "出院指导要点缺失会使患者离院后的自我管理不完整。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-011",
+      "CITE-013",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D05",
+    "explanation": "未记录患者理解程度，无法判断出院指导是否有效。",
+    "suggestion_template": "请补充该专科观察要点，并与医嘱、生命体征及护理措施核对。",
+    "citation_refs": [
+      "CITE-011",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D06",
+    "explanation": "出院指导出现诊断、处方或剂量建议，属于越界内容。",
+    "suggestion_template": "请删除诊断、处方或剂量结论，改为客观观察记录，并由医师确认。",
+    "citation_refs": [
+      "CITE-019"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "D07",
+    "explanation": "出院指导模糊表述无法支持患者执行与随访。",
+    "suggestion_template": "请核对原始记录，补充或修正“出院指导模糊表述”相关事实，并保留时间、签名与依据。",
+    "citation_refs": [
+      "CITE-001",
+      "CITE-008"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H06",
+    "explanation": "呼吸困难或低氧是心衰恶化的重要信号，必须形成观察、处理、评价和宣教闭环。",
+    "suggestion_template": "请补充呼吸困难/SpO2 的观察、对应措施、效果评价和宣教点；若在医生病程中，标注需跨模块核实。",
+    "citation_refs": [
+      "CITE-011",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H07",
+    "explanation": "水肿、体重和出入量是容量管理的核心指标，单次记录不足以判断趋势。",
+    "suggestion_template": "请补充出入量、体重、水肿的措施与评价，并记录限盐限水宣教。",
+    "citation_refs": [
+      "CITE-012",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H08",
+    "explanation": "活动耐力下降需要活动分级、休息指导和效果评价，避免过度活动。",
+    "suggestion_template": "请补充活动分级、床旁活动、防跌倒提示及活动后评价。",
+    "citation_refs": [
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H09",
+    "explanation": "心率心律异常需要连续观察和用药反应评价，单纯记录数值不足以形成闭环。",
+    "suggestion_template": "请补充心率心律观察、用药反应、效果评价和宣教要点。",
+    "citation_refs": [
+      "CITE-011"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "H10",
+    "explanation": "皮肤受压风险需要评估、减压措施、效果评价和患者配合宣教。",
+    "suggestion_template": "请补充皮肤评估、翻身减压、皮肤完整性评价及体位变换宣教。",
+    "citation_refs": [
+      "CITE-009",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P06",
+    "explanation": "胸痛胸闷是冠心病/PCI 术后重点观察点，需要报告、处置、评价和复发识别宣教。",
+    "suggestion_template": "请补充胸痛观察、报告、遵医嘱处理、效果评价和急诊指征宣教。",
+    "citation_refs": [
+      "CITE-016",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P07",
+    "explanation": "心率心律或血压异常需要监测、用药观察和患者自我识别指导。",
+    "suggestion_template": "请补充心电/血压监测、用药反应、效果评价和规律服药宣教。",
+    "citation_refs": [
+      "CITE-016"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P08",
+    "explanation": "PCI 穿刺点观察必须包含远端循环、异常报告和处理评价。",
+    "suggestion_template": "请补充穿刺点、远端循环、出血/血肿评价及异常告知宣教。",
+    "citation_refs": [
+      "CITE-016",
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P09",
+    "explanation": "活动与排便管理影响心肌耗氧和出血风险，应有具体指导与评价。",
+    "suggestion_template": "请补充活动/休息、避免用力排便、效果评价和生活方式宣教。",
+    "citation_refs": [
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "P10",
+    "explanation": "饮食与生活方式是冠心病二级预防的重要组成部分，需要可执行的宣教。",
+    "suggestion_template": "请补充低脂低盐、戒烟限酒、效果评价和复诊宣教。",
+    "citation_refs": [
+      "CITE-018"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N21",
+    "explanation": "护理级别决定生命体征观察频次；时间点之间超时且无记录，提示观察频次不足。",
+    "suggestion_template": "按护理级别补录生命体征；护理级别变更时同步调整观察频次并记录。",
+    "citation_refs": [
+      "CITE-004",
+      "CITE-020"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N22",
+    "explanation": "生命体征记录应包含体温、脉搏、呼吸、血压与血氧；部分缺失会使趋势判断失真。",
+    "suggestion_template": "补录缺失的生命体征；如数据在体温单/监护记录中，请注明位置。",
+    "citation_refs": [
+      "CITE-020"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N23",
+    "explanation": "输液泵/静脉泵入需记录泵速（ml/h）及调整前后血压；本规则不适用于普通静滴。",
+    "suggestion_template": "记录泵入速度（ml/h）及调整前后血压；速度调整以医嘱为准。",
+    "citation_refs": [
+      "CITE-020"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N24",
+    "explanation": "留置针与外周静脉通路需记录穿刺点及敷料观察；普通静滴与动脉穿刺点不由本条判定。",
+    "suggestion_template": "记录穿刺点有无红肿、渗血、渗液、疼痛或条索，以及敷料和通路通畅情况。",
+    "citation_refs": [
+      "CITE-020"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N25",
+    "explanation": "医嘱开立复查后，护理记录应体现采样/送检或结果，未执行时记录原因与报告。",
+    "suggestion_template": "按医嘱完成复查并记录采样/送检时间与结果；未执行时记录原因、报告医师及后续安排。",
+    "citation_refs": [
+      "CITE-020",
+      "CITE-022"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N26",
+    "explanation": "护理级别变更后，护理记录应体现级别与变更时间，便于核对观察频次。",
+    "suggestion_template": "在护理记录中写明护理级别变更时间、依据及频次调整，并与医嘱核对。",
+    "citation_refs": [
+      "CITE-020",
+      "CITE-004"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N27",
+    "explanation": "吸氧记录应包含氧疗方式、流量（L/min）及给氧后 SpO2，便于评价疗效。",
+    "suggestion_template": "在同一记录中补记给氧方式、流量（L/min）及给氧后 SpO2，并记录症状变化。",
+    "citation_refs": [
+      "CITE-020",
+      "CITE-013"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  },
+  {
+    "rule_id": "N28",
+    "explanation": "血管活性药静脉泵入应记录泵入前后或调整前后血压，保障用药安全。",
+    "suggestion_template": "按护理常规记录泵入前、泵入期间及调整速度前后的血压，异常时及时报告医师。",
+    "citation_refs": [
+      "CITE-013",
+      "CITE-020"
+    ],
+    "llm_allowed": false,
+    "offline_capable": true,
+    "version": "1.0.0",
+    "status": "draft"
+  }
+]

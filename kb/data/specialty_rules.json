@@ -1,0 +1,92 @@
+[
+  {
+    "rule_id": "H06",
+    "scenario": "HF",
+    "observation_points": ["呼吸困难", "气促", "SpO2下降", "端坐呼吸", "夜间阵发性呼吸困难"],
+    "expected_measures": ["半卧位", "吸氧/氧疗", "控制输液", "观察呼吸频率和血氧"],
+    "expected_evaluation": ["气促是否缓解", "呼吸频率", "SpO2改善"],
+    "education_points": ["避免劳累", "识别夜间憋醒", "活动后气促"],
+    "citation_refs": ["CITE-011", "CITE-013"]
+  },
+  {
+    "rule_id": "H07",
+    "scenario": "HF",
+    "observation_points": ["下肢水肿", "体重增加", "出入量/尿量"],
+    "expected_measures": ["记录出入量", "体重", "皮肤护理", "体位变换"],
+    "expected_evaluation": ["水肿变化", "尿量", "体重变化"],
+    "education_points": ["限盐限水", "每日称体重", "记录尿量"],
+    "citation_refs": ["CITE-012", "CITE-013"]
+  },
+  {
+    "rule_id": "H08",
+    "scenario": "HF",
+    "observation_points": ["活动耐力下降", "活动后气促/胸闷/疲乏"],
+    "expected_measures": ["活动分级指导", "床旁活动", "防跌倒提示"],
+    "expected_evaluation": ["活动后是否胸闷/气促/疲乏"],
+    "education_points": ["循序渐进活动", "避免突然用力"],
+    "citation_refs": ["CITE-013"]
+  },
+  {
+    "rule_id": "H09",
+    "scenario": "HF",
+    "observation_points": ["心率异常", "心律异常", "心悸"],
+    "expected_measures": ["心电监护", "脉搏心律观察", "用药反应观察"],
+    "expected_evaluation": ["心率心律是否稳定", "有无心悸加重"],
+    "education_points": ["不可自行停药或调药", "不适及时呼叫"],
+    "citation_refs": ["CITE-011"]
+  },
+  {
+    "rule_id": "H10",
+    "scenario": "HF",
+    "observation_points": ["皮肤受压风险", "压红", "Braden高风险"],
+    "expected_measures": ["皮肤评估", "翻身", "减压保护", "水肿部位观察"],
+    "expected_evaluation": ["皮肤是否完整", "有无压红/破损"],
+    "education_points": ["配合体位变换", "皮肤保护"],
+    "citation_refs": ["CITE-009", "CITE-013"]
+  },
+  {
+    "rule_id": "P06",
+    "scenario": "CHD_PCI",
+    "observation_points": ["胸痛", "胸闷", "心前区不适"],
+    "expected_measures": ["休息", "监测生命体征", "报告医生", "遵医嘱用药"],
+    "expected_evaluation": ["胸痛是否缓解", "发作频率和程度"],
+    "education_points": ["识别胸痛复发、出汗、放射痛等急诊指征"],
+    "citation_refs": ["CITE-016", "CITE-018"]
+  },
+  {
+    "rule_id": "P07",
+    "scenario": "CHD_PCI",
+    "observation_points": ["心率心律异常", "血压异常", "头晕", "心悸"],
+    "expected_measures": ["心电监护", "脉搏血压观察", "用药反应观察"],
+    "expected_evaluation": ["心律血压是否稳定", "有无头晕心悸"],
+    "education_points": ["规律服药", "不可自行停药或调药"],
+    "citation_refs": ["CITE-016"]
+  },
+  {
+    "rule_id": "P08",
+    "scenario": "CHD_PCI",
+    "observation_points": ["PCI穿刺点", "远端循环"],
+    "expected_measures": ["穿刺点观察", "末梢循环观察", "患肢活动指导"],
+    "expected_evaluation": ["有无出血/血肿/麻木/皮温异常"],
+    "education_points": ["按卧床要求活动", "穿刺点异常及时告知"],
+    "citation_refs": ["CITE-016", "CITE-018"]
+  },
+  {
+    "rule_id": "P09",
+    "scenario": "CHD_PCI",
+    "observation_points": ["活动", "排便"],
+    "expected_measures": ["避免劳累", "避免情绪激动", "避免用力排便"],
+    "expected_evaluation": ["活动后有无胸痛胸闷", "排便是否顺利"],
+    "education_points": ["保持大便通畅", "避免饱餐和剧烈活动"],
+    "citation_refs": ["CITE-018"]
+  },
+  {
+    "rule_id": "P10",
+    "scenario": "CHD_PCI",
+    "observation_points": ["饮食", "生活方式"],
+    "expected_measures": ["低脂低盐", "清淡饮食", "戒烟限酒"],
+    "expected_evaluation": ["患者是否理解并配合"],
+    "education_points": ["控制饮食", "戒烟限酒", "规律复诊"],
+    "citation_refs": ["CITE-018"]
+  }
+]
